@@ -75,6 +75,18 @@ pribin:
 <img src="assets/section-ai.svg" width="100%" alt="ai" />
 
 <p align="center">
+  <a href="https://github.com/PRIBINKBENNY/22-lora-text2sql"><img src="assets/cards/22-lora-text2sql.svg" width="49%" alt="22-lora-text2sql" /></a>
+  <a href="https://github.com/PRIBINKBENNY/23-token-tax"><img src="assets/cards/23-token-tax.svg" width="49%" alt="23-token-tax" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/PRIBINKBENNY/24-injection-stress"><img src="assets/cards/24-injection-stress.svg" width="49%" alt="24-injection-stress" /></a>
+  <a href="https://github.com/PRIBINKBENNY/25-hallucination-check"><img src="assets/cards/25-hallucination-check.svg" width="49%" alt="25-hallucination-check" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/PRIBINKBENNY/26-eval-stats"><img src="assets/cards/26-eval-stats.svg" width="49%" alt="26-eval-stats" /></a>
+  <a href="https://github.com/PRIBINKBENNY/27-llm-cascade"><img src="assets/cards/27-llm-cascade.svg" width="49%" alt="27-llm-cascade" /></a>
+</p>
+<p align="center">
   <a href="https://github.com/PRIBINKBENNY/16-spec-decode-lab"><img src="assets/cards/16-spec-decode-lab.svg" width="49%" alt="16-spec-decode-lab" /></a>
   <a href="https://github.com/PRIBINKBENNY/17-json-guard-decoding"><img src="assets/cards/17-json-guard-decoding.svg" width="49%" alt="17-json-guard-decoding" /></a>
 </p>
@@ -105,6 +117,16 @@ pribin:
 
 <img src="assets/section-gallery.svg" width="100%" alt="gallery" />
 
+<p align="center">
+  <a href="https://github.com/PRIBINKBENNY/27-llm-cascade"><img src="https://raw.githubusercontent.com/PRIBINKBENNY/27-llm-cascade/main/docs/cascades.png" width="49%" /></a>
+  <a href="https://github.com/PRIBINKBENNY/26-eval-stats"><img src="https://raw.githubusercontent.com/PRIBINKBENNY/26-eval-stats/main/docs/forest.png" width="49%" /></a>
+</p>
+<p align="center"><sub><b>27-llm-cascade</b>: cost vs hallucination for six LLMs and cascades · <b>26-eval-stats</b>: which of my own claims survive a paired test</sub></p>
+<p align="center">
+  <a href="https://github.com/PRIBINKBENNY/23-token-tax"><img src="https://raw.githubusercontent.com/PRIBINKBENNY/23-token-tax/main/docs/heatmap.png" width="49%" /></a>
+  <a href="https://github.com/PRIBINKBENNY/24-injection-stress"><img src="https://raw.githubusercontent.com/PRIBINKBENNY/24-injection-stress/main/docs/evasion.png" width="49%" /></a>
+</p>
+<p align="center"><sub><b>23-token-tax</b>: what the same sentence costs in 18 languages across 11 tokenizers · <b>24-injection-stress</b>: one-line obfuscations vs three detectors</sub></p>
 <p align="center">
   <a href="https://github.com/PRIBINKBENNY/21-mini-serve"><img src="https://raw.githubusercontent.com/PRIBINKBENNY/21-mini-serve/main/docs/timeline.png" width="49%" /></a>
   <a href="https://github.com/PRIBINKBENNY/16-spec-decode-lab"><img src="https://raw.githubusercontent.com/PRIBINKBENNY/16-spec-decode-lab/main/docs/anatomy.png" width="49%" /></a>
