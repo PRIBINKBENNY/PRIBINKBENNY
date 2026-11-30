@@ -7,6 +7,24 @@ FONT = "Segoe UI, Helvetica, Arial, sans-serif"
 MONO = "SFMono-Regular, Consolas, Menlo, monospace"
 
 PROJECTS = [
+    ("16-spec-decode-lab", "Spec-Decode Lab", "LLM INFERENCE · SPEED",
+     "Speculative decoding from scratch, exact-output tested, with an adaptive drafter",
+     "1.28× overall · 2.27× on rewrites", ["Drafts", "KV cache", "χ² test"], ("#38bdf8", "#22c55e"), "bolt"),
+    ("17-json-guard-decoding", "JSON Guard", "LLM INFERENCE · STRUCTURED OUTPUT",
+     "Grammar-constrained decoding: a schema automaton masks every token a 135M model emits",
+     "valid JSON 8% → 100%", ["Automaton", "Trie", "Schemas"], ("#a78bfa", "#f472b6"), "braces"),
+    ("18-quant-lab", "Quant Lab", "LLM INFERENCE · COMPRESSION",
+     "int8/4/3 quantization + AWQ from scratch, then real int8 and its activation outliers",
+     "2.2× smaller · 1.5× faster on CPU", ["RTN", "AWQ", "int8"], ("#f59e0b", "#ef4444"), "bits"),
+    ("21-mini-serve", "Mini-Serve", "LLM SERVING · SYSTEMS",
+     "A tiny vLLM: paged KV cache, continuous batching, preemption, HTTP streaming",
+     "2.9× throughput vs one-at-a-time", ["Paged KV", "Batching", "Llama"], ("#22d3ee", "#6366f1"), "server"),
+    ("19-semantic-cache-traps", "Semantic Cache Traps", "LLM SERVING · CORRECTNESS",
+     "Why 'similar question → cached answer' serves wrong answers, and how to stop it",
+     "wrong hits 64% → 6%", ["Embeddings", "Slots", "Judge"], ("#34d399", "#f43f5e"), "db"),
+    ("20-rag-chunking-lab", "RAG Chunking Lab", "AI · RETRIEVAL",
+     "7 chunkers × BM25 / dense / hybrid / rerank, scored on hit rate and prompt cost",
+     "87% hit@3 at 500 tokens", ["Chunking", "Hybrid", "Rerank"], ("#818cf8", "#22d3ee"), "split"),
     ("15-mcp-taint-guard", "MCP Taint Guard", "AI SECURITY · AGENTS",
      "MCP gateway that tracks where secrets flow and blocks prompt-injection exfiltration",
      "16/17 attacks stopped · 8/8 tasks work", ["MCP", "Taint", "Security"], ("#f43f5e", "#f59e0b"), "shield"),
@@ -76,6 +94,11 @@ def glyph(kind, c):
         "chip": f'<g {s}><rect x="10" y="10" width="20" height="20" rx="3"/><path d="M15 4v6M25 4v6M15 30v6M25 30v6M4 15h6M4 25h6M30 15h6M30 25h6"/></g>',
         "bolt": f'<path {s} d="M22 2L6 22h12l-2 16 16-20H20z"/>',
         "shield": f'<g {s}><path d="M20 3l14 5v10c0 9-6 15-14 19C12 33 6 27 6 18V8z"/><path d="M14 19l4 4 8-9"/></g>',
+        "braces": f'<g {s}><path d="M14 4c-5 0-5 3-5 8s-1 8-5 8c4 0 5 3 5 8s0 8 5 8M26 4c5 0 5 3 5 8s1 8 5 8c-4 0-5 3-5 8s0 8-5 8"/></g>',
+        "bits": f'<g {s}><rect x="4" y="6" width="32" height="8" rx="2"/><rect x="4" y="18" width="20" height="8" rx="2"/><rect x="4" y="30" width="10" height="6" rx="2"/></g>',
+        "server": f'<g {s}><rect x="5" y="5" width="30" height="12" rx="3"/><rect x="5" y="23" width="30" height="12" rx="3"/><path d="M11 11h2M11 29h2M20 11h10M20 29h10"/></g>',
+        "db": f'<g {s}><ellipse cx="20" cy="8" rx="13" ry="5"/><path d="M7 8v24c0 3 6 5 13 5s13-2 13-5V8M7 20c0 3 6 5 13 5s13-2 13-5"/></g>',
+        "split": f'<g {s}><rect x="4" y="4" width="14" height="32" rx="2"/><path d="M8 10h6M8 16h6M8 22h6M8 28h6M22 10h14M22 20h14M22 30h14"/></g>',
         "toc": f'<g {s}><path d="M6 8h28M10 16h24M14 24h20M10 32h24"/><circle cx="4" cy="8" r="1.5"/></g>',
     }[kind]
 

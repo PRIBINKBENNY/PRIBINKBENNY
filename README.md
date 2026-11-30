@@ -75,6 +75,18 @@ pribin:
 <img src="assets/section-ai.svg" width="100%" alt="ai" />
 
 <p align="center">
+  <a href="https://github.com/PRIBINKBENNY/16-spec-decode-lab"><img src="assets/cards/16-spec-decode-lab.svg" width="49%" alt="16-spec-decode-lab" /></a>
+  <a href="https://github.com/PRIBINKBENNY/17-json-guard-decoding"><img src="assets/cards/17-json-guard-decoding.svg" width="49%" alt="17-json-guard-decoding" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/PRIBINKBENNY/18-quant-lab"><img src="assets/cards/18-quant-lab.svg" width="49%" alt="18-quant-lab" /></a>
+  <a href="https://github.com/PRIBINKBENNY/21-mini-serve"><img src="assets/cards/21-mini-serve.svg" width="49%" alt="21-mini-serve" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/PRIBINKBENNY/19-semantic-cache-traps"><img src="assets/cards/19-semantic-cache-traps.svg" width="49%" alt="19-semantic-cache-traps" /></a>
+  <a href="https://github.com/PRIBINKBENNY/20-rag-chunking-lab"><img src="assets/cards/20-rag-chunking-lab.svg" width="49%" alt="20-rag-chunking-lab" /></a>
+</p>
+<p align="center">
   <a href="https://github.com/PRIBINKBENNY/15-mcp-taint-guard"><img src="assets/cards/15-mcp-taint-guard.svg" width="49%" alt="15-mcp-taint-guard" /></a>
   <a href="https://github.com/PRIBINKBENNY/14-stair-rag"><img src="assets/cards/14-stair-rag.svg" width="49%" alt="14-stair-rag" /></a>
 </p>
@@ -92,6 +104,17 @@ pribin:
 </p>
 
 <img src="assets/section-gallery.svg" width="100%" alt="gallery" />
+
+<p align="center">
+  <a href="https://github.com/PRIBINKBENNY/21-mini-serve"><img src="https://raw.githubusercontent.com/PRIBINKBENNY/21-mini-serve/main/docs/timeline.png" width="49%" /></a>
+  <a href="https://github.com/PRIBINKBENNY/16-spec-decode-lab"><img src="https://raw.githubusercontent.com/PRIBINKBENNY/16-spec-decode-lab/main/docs/anatomy.png" width="49%" /></a>
+</p>
+<p align="center"><sub><b>21-mini-serve</b>: continuous batching filling freed KV pages · <b>16-spec-decode-lab</b>: which draft tokens the big model accepted</sub></p>
+<p align="center">
+  <a href="https://github.com/PRIBINKBENNY/17-json-guard-decoding"><img src="https://raw.githubusercontent.com/PRIBINKBENNY/17-json-guard-decoding/main/docs/example.png" width="49%" /></a>
+  <a href="https://github.com/PRIBINKBENNY/18-quant-lab"><img src="https://raw.githubusercontent.com/PRIBINKBENNY/18-quant-lab/main/docs/runtime.png" width="49%" /></a>
+</p>
+<p align="center"><sub><b>17-json-guard-decoding</b>: the grammar masking tokens as the model writes · <b>18-quant-lab</b>: activation outliers and real int8 speed vs quality</sub></p>
 
 <p align="center">
   <a href="https://github.com/PRIBINKBENNY/15-mcp-taint-guard"><img src="https://raw.githubusercontent.com/PRIBINKBENNY/15-mcp-taint-guard/main/docs/timeline.png" width="49%" /></a>
